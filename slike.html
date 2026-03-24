@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8"> <!-- postavlja karakter set na UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- osigurava responzivnost stranice -->
+    <title>Galerija slika</title> 
+    <link rel="stylesheet" href="style.css"> <!-- povezivanje CSS datoteke -->
+</head>
+<body>
+    <header>
+        <h1>Galerija slika</h1>
+        <div class="nav-container">
+            <!-- gumb za navigaciju -->
+            <button class="nav-btn">Izbornik</button>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Početna</a></li>
+                    <li><a href="grafikon.html">Grafikon</a></li>
+                    <li><a href="slike.html">Galerija</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="gallery">
+            <!-- galerija slika, svaka slika povezana s lightboxom -->
+            <a href="#img1"><img src="thumb1.jpeg" alt="Slika 1"></a>
+            <a href="#img2"><img src="thumb2.jpeg" alt="Slika 2"></a>
+            <a href="#img3"><img src="thumb3.jpg" alt="Slika 3"></a>
+            <a href="#img4"><img src="thumb4.jpg" alt="Slika 4"></a>
+            <a href="#img5"><img src="thumb5.jpg" alt="Slika 5"></a>
+            <a href="#img6"><img src="thumb6.png" alt="Slika 6"></a>
+            <a href="#img7"><img src="thumb7.jpg" alt="Slika 7"></a>
+            <a href="#img8"><img src="thumb8.jpg" alt="Slika 8"></a>
+        </div>
+
+        <!-- lightbox za prikaz veće slike -->
+        <div id="img1" class="lightbox">
+            <a href="#" class="close">×</a> <!-- gumb za zatvaranje lightboxa -->
+            <img src="thumb1.jpeg" alt="Slika 1">
+        </div>
+
+        <div id="img2" class="lightbox">
+            <a href="#" class="close">×</a>
+            <img src="thumb2.jpeg" alt="Slika 2">
+        </div>
+
+        <div id="img3" class="lightbox">
+            <a href="#" class="close">×</a>
+            <img src="thumb3.jpg" alt="Slika 3">
+        </div>
+        <div id="img4" class="lightbox">
+            <a href="#" class="close">×</a>
+            <img src="thumb4.jpg" alt="Slika 4">
+        </div>
+        <div id="img5" class="lightbox">
+            <a href="#" class="close">×</a>
+            <img src="thumb5.jpg" alt="Slika 5">
+        </div>
+        <div id="img6" class="lightbox">
+            <a href="#" class="close">×</a>
+            <img src="thumb6.png" alt="Slika 6">
+        </div>
+        <div id="img7" class="lightbox">
+            <a href="#" class="close">×</a>
+            <img src="thumb7.jpg" alt="Slika 7">
+        </div>
+        <div id="img8" class="lightbox">
+            <a href="#" class="close">×</a>
+            <img src="thumb8.jpg" alt="Slika 8">
+        </div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8"> <!-- postavlja karakter set na UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- osigurava responzivnost stranice -->
+    <title>Grafikon - Filmova</title>
+    <link rel="stylesheet" href="style.css"> <!-- povezivanje CSS datoteke -->
+</head>
+<body>
+    <header>
+        <h1>Grafikon</h1>
+        <div class="nav-container">
+            <!-- gumb za navigaciju -->
+            <button class="nav-btn">Izbornik</button>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Početna</a></li>
+                    <li><a href="grafikon.html">Grafikon</a></li>
+                    <li><a href="slike.html">Galerija</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="grid-container chart-page">
+        <h2 class="title">Filmovi - Histogram</h2>
+        
+        <div class="histogram-view">
+            <div class="histogram">
+                <!-- barovi grafikona s dinamičkim visinama -->
+                <div class="bar-container">
+                    <div class="bar" style="--h: 91%;" data-info="9.1"></div> <!-- Visina stupca definirana varijablom -->
+                    <span>Komedija</span>
+                </div>
+                <div class="bar-container">
+                    <div class="bar" style="--h: 82%;" data-info="8.2"></div>
+                    <span>Drama</span>
+                </div>
+                <div class="bar-container">
+                    <div class="bar" style="--h: 77%;" data-info="7.7"></div>
+                    <span>Animacija</span>
+                </div>
+                <div class="bar-container">
+                    <div class="bar" style="--h: 70%;" data-info="7.0"></div>
+                    <span>Akcija</span>
+                </div>
+                <div class="bar-container">
+                    <div class="bar" style="--h: 52%;" data-info="5.2"></div>
+                    <span>Romantični</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="pie-view">
+            <div class="pie-chart"></div>
+            <ul class="pie-legend">
+                <li><span class="dot c1"></span> Komedija (26%)</li>
+                <li><span class="dot c2"></span> Drama (26%)</li>
+                <li><span class="dot c3"></span> Akcija (11%)</li>
+                <li><span class="dot c4"></span> Ostalo (37%)</li>
+            </ul>
+        </div>
+
+        <fieldset>
+            <legend>Osobni podaci</legend>
+            <div class="form-group">
+                <label>Ime: <input type="text"></label>
+                <label>Prezime: <input type="text"></label>
+            </div>
+            <button class="btn-dalje">Dalje</button>
+            <div class="form-group" style="margin-top: 15px;">
+                <label>Odaberi žanr: 
+                    <select>
+                        <option>-- Odaberi --</option>
+                        <option>Komedija</option>
+                        <option>Drama</option>
+                        <option>Akcija</option>
+                        <option>Romantični</option>
+                    </select>
+                </label>
+            </div>
+        </fieldset>
+    </main>
+</body>
+</html>

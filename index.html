@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8"> <!-- postavlja karakter set na UTF-8 za podršku svih znakova -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- osigurava responzivnost stranice na mobilnim uređajima -->
+    <meta name="description" content="Baza podataka o filmovima - LV1 Web programiranje"> <!-- opis stranice za SEO i pretraživače -->
+    <title>Početna stranica</title>
+    <link rel="stylesheet" href="style.css"> <!-- povezivanje CSS datoteke za stilizaciju -->
+</head>
+<body>
+    <header role="banner">
+        <h1>Početna stranica</h1>
+        <div class="nav-container">
+            <!-- gumb za navigaciju koji omogućava otvaranje izbornika -->
+            <button class="nav-btn" aria-haspopup="true">Izbornik</button>
+            <nav role="navigation" aria-label="Glavni izbornik">
+                <ul>
+                    <li><a href="index.html">Početna</a></li>
+                    <li><a href="grafikon.html">Grafikon</a></li>
+                    <li><a href="slike.html">Galerija</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="grid-container">
+        <section class="table-container">
+            <h2 class="title">Popis Filmova</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Naslov</th>
+                        <th>Godina</th>
+                        <th>Žanr</th>
+                        <th>Ocjena</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>51</td><td>Some Like It Hot</td><td>1959</td><td>Komedija</td><td>9.1</td></tr>
+                    <tr><td>49</td><td>Fail-Safe</td><td>1964</td><td>Drama</td><td>8.2</td></tr>
+                    <tr><td>2</td><td>Bugs Bunny's Third Movie</td><td>1982</td><td>Animacija</td><td>7.7</td></tr>
+                    <tr><td>22</td><td>A ciascuno il suo</td><td>1967</td><td>Drama</td><td>7.6</td></tr>
+			        <tr><td>3</td><td>18 anni tra una settimana</td><td>1991</td><td>Drama</td><td>6.5</td></tr>
+			        <tr><td>17</td><td>Ride a Wild Pony</td><td>1976</td><td>Romantični</td><td>5.7</td></tr>
+			        <tr><td>18</td><td>Diner</td><td>1982</td><td>Komedija</td><td>7.0</td></tr>
+			        <tr><td>20</td><td>A che servono questi quattrini?</td><td>1942</td><td>Komedija</td><td>5.9</td></tr>
+			        <tr><td>22</td><td>A ciascuno il suo</td><td>1967</td><td>Drama</td><td>7.6</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <aside role="complementary">
+            <h3>Izdvojeni Plakat</h3>
+            <picture>
+                <!-- slika koja se koristi kao plakat za film -->
+                <source media="(max-width: 600px)" srcset="thumb1-mobile.jpg">
+                <img src="thumb1.jpeg" alt="Poster filma Some Like It Hot" loading="lazy"> <!-- Alt tekst za pristupačnost -->
+            </picture>
+        </aside>
+    </main>
+
+    <footer class="grid-container">
+        <p>© 2026 Web Programiranje - LV1</p>
+    </footer>
+</body>
+</html>
